@@ -1,0 +1,8 @@
+# Environment files
+.env
+!.env.example
+
+# Docker and local runtime artifacts
+*.log
+.DS_Store
+dist/
